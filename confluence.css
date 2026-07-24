@@ -1,0 +1,492 @@
+/* Confluence Stylesheet - Institutional & Corporate Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #db0011; /* HSBC Red */
+  --primary-hover: #b8000e;
+  --bg-main: #f4f6f8;
+  --bg-card: #ffffff;
+  --bg-sidebar: #0f1624;
+  --border-color: #dfe1e6;
+  --text-main: #172b4d;
+  --text-muted: #5e6c84;
+  --text-white: #ffffff;
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Status Colors */
+  --color-info: #deebff;
+  --color-info-border: #4c9aff;
+  --color-info-text: #0747a6;
+  --color-warning: #fffae6;
+  --color-warning-border: #ffc400;
+  --color-warning-text: #826100;
+  --color-error: #ffebe6;
+  --color-error-border: #ff5630;
+  --color-error-text: #bf2600;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar Navigation */
+.wiki-sidebar {
+  width: 280px;
+  background-color: var(--bg-sidebar);
+  color: var(--text-white);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border-color);
+}
+
+.sidebar-header {
+  padding: 1.5rem 1.25rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hsbc-logo-mock {
+  width: 32px;
+  height: 20px;
+  background-color: var(--primary-color);
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.sidebar-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.sidebar-title span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.15rem;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 1rem 0;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.menu-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  color: #6b778c;
+  padding: 0.5rem 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.menu-item a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1.25rem;
+  color: #a5b4fc;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.menu-item a:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-white);
+}
+
+.menu-item.active a {
+  background-color: rgba(219, 0, 17, 0.1);
+  border-left-color: var(--primary-color);
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.sidebar-footer {
+  padding: 1rem 1.25rem;
+  font-size: 0.7rem;
+  color: #6b778c;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Main Content Area */
+.wiki-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Top Banner with Search */
+.wiki-top-bar {
+  height: 56px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  flex-shrink: 0;
+}
+
+.search-box-container {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 0.25rem 0.75rem;
+  width: 450px;
+  max-width: 100%;
+}
+
+.search-box-container:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+.search-input {
+  border: none;
+  background: transparent;
+  flex-grow: 1;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  outline: none;
+  padding: 0.25rem 0;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.search-btn:hover {
+  color: var(--primary-color);
+}
+
+.user-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Main Body Content */
+.wiki-body {
+  flex-grow: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  position: relative;
+}
+
+.wiki-page {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.breadcrumbs a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+  color: var(--primary-color);
+}
+
+/* Wiki Content Styling */
+h1.page-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #091e42;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.75rem;
+}
+
+.page-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.page-meta span strong {
+  color: var(--text-main);
+}
+
+.fcc-rating-badge {
+  background-color: rgba(219, 0, 17, 0.05);
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 0.7rem;
+}
+
+p.lead-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #172b4d;
+  margin-bottom: 1.5rem;
+}
+
+/* Typology Headers & Content */
+.typology-section {
+  margin-top: 2rem;
+}
+
+.typology-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #091e42;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.typology-title::before {
+  content: '';
+  width: 4px;
+  height: 18px;
+  background-color: var(--primary-color);
+  display: inline-block;
+  border-radius: 2px;
+}
+
+.typology-content {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #344563;
+  margin-bottom: 1rem;
+}
+
+/* Confluence Macro Callout Boxes */
+.confluence-macro {
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  border-left: 4px solid;
+  margin: 1.5rem 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.confluence-macro.info {
+  background-color: var(--color-info);
+  border-left-color: var(--color-info-border);
+  color: var(--color-info-text);
+}
+
+.confluence-macro.warning {
+  background-color: var(--color-warning);
+  border-left-color: var(--color-warning-border);
+  color: var(--color-warning-text);
+}
+
+.confluence-macro.error {
+  background-color: var(--color-error);
+  border-left-color: var(--color-error-border);
+  color: var(--color-error-text);
+}
+
+/* Search results View overlays */
+.search-results-overlay {
+  display: none;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.search-results-header {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-query-highlight {
+  font-family: monospace;
+  background-color: var(--color-info);
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  color: var(--color-info-text);
+}
+
+/* Dynamic cross market compiler styling */
+.cross-market-compiler {
+  margin-bottom: 2rem;
+  background-color: #fafbfc;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+
+.compiler-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.compiler-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.compiler-tag {
+  font-size: 0.65rem;
+  background-color: #6b778c;
+  color: white;
+  padding: 0.15rem 0.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.compiler-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.compiler-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary-color);
+  border-radius: 4px;
+  padding: 1rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.compiler-card h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #091e42;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.compiler-card p {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #344563;
+}
+
+/* Standard search matching lists */
+.search-matching-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.matching-item {
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.matching-item:hover {
+  background-color: #fafbfc;
+}
+
+.matching-item-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.matching-item-title a {
+  color: #0052cc;
+  text-decoration: none;
+}
+
+.matching-item-title a:hover {
+  text-decoration: underline;
+}
+
+.matching-item-snippet {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #344563;
+}
+
+/* Match Highlight */
+.match-highlight {
+  background-color: #fffae6;
+  border-bottom: 1.5px solid #ffc400;
+  font-weight: 500;
+  padding: 0 0.1rem;
+}

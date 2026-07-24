@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asia Markets FCR Repository (2025) - Confluence Space</title>
+    <link rel="stylesheet" href="confluence.css">
+</head>
+<body>
+    <!-- Sidebar Space Directory -->
+    <nav class="wiki-sidebar">
+        <div class="sidebar-header">
+            <div class="hsbc-logo-mock" title="HSBC FCR Compliance Division"></div>
+            <div class="sidebar-title">
+                Global FCR Portal
+                <span>Intranet Wiki Repository</span>
+            </div>
+        </div>
+        
+        <ul class="sidebar-menu">
+            <li class="menu-label">Space Pages</li>
+            <li class="menu-item active" data-page="home">
+                <a href="#">🏠 Space Overview</a>
+            </li>
+            
+            <li class="menu-label" style="margin-top: 1rem;">Jurisdictions</li>
+            <li class="menu-item" data-page="singapore">
+                <a href="#">🇸🇬 Singapore (SG)</a>
+            </li>
+            <li class="menu-item" data-page="hongkong">
+                <a href="#">🇭🇰 Hong Kong (HK)</a>
+            </li>
+            <li class="menu-item" data-page="india">
+                <a href="#">🇮🇳 India (IN)</a>
+            </li>
+            <li class="menu-item" data-page="uae">
+                <a href="#">🇦🇪 United Arab Emirates (AE)</a>
+            </li>
+            <li class="menu-item" data-page="philippines">
+                <a href="#">🇵🇭 Philippines (PH)</a>
+            </li>
+        </ul>
+        
+        <div class="sidebar-footer">
+            <span>Security Classification:</span><br>
+            <strong style="color: #ff5630;">INTERNAL USE ONLY</strong><br>
+            <span>HSBC FCR Division © 2026</span>
+        </div>
+    </nav>
+
+    <!-- Main Content Panel -->
+    <div class="wiki-container">
+        <!-- Top Bar with search and user controls -->
+        <header class="wiki-top-bar">
+            <div class="search-box-container">
+                <input type="text" id="wiki-search-input" class="search-input" placeholder="Search this space... (e.g. 'DAC', 'TBML', 'Sanctions')">
+                <button id="wiki-search-btn" class="search-btn" onclick="performSearch(document.getElementById('wiki-search-input').value.trim());">🔍 Search</button>
+            </div>
+            
+            <div class="user-badge">
+                <span>HSBC Compliance Analyst</span>
+                <div class="avatar" title="FCC Team Member">CA</div>
+            </div>
+        </header>
+
+        <!-- Main Body scroll pane -->
+        <main class="wiki-body">
+            <!-- Normal Wiki Page Container -->
+            <article id="wiki-page-content" class="wiki-page">
+                <!-- Programmatically rendered by search.js -->
+            </article>
+
+            <!-- Search Results Overlay Container -->
+            <article id="search-results-overlay" class="search-results-overlay">
+                <!-- Programmatically rendered by search.js when search is triggered -->
+            </article>
+        </main>
+    </div>
+
+    <!-- Script Files: Load Data First, then Search Engine -->
+    <script src="markets.js"></script>
+    <script src="search.js"></script>
+</body>
+</html>
